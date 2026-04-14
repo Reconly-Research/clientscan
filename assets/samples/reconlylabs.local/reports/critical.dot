@@ -1,0 +1,21 @@
+digraph G {
+  graph [layout=twopi, root="app:reconlylabs.local", bgcolor="#0b1220", fontname="Helvetica", fontsize=18, labelloc=t, label="Critical Exposure Graph", pad=0.5, nodesep=0.48, ranksep=1.2, overlap=false, splines=true, concentrate=true];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#334155", fontcolor="#e2e8f0", penwidth=1.2];
+  edge [color="#64748b", penwidth=1.2, arrowsize=0.75, fontname="Helvetica", fontsize=10, fontcolor="#cbd5e1"];
+  "app:reconlylabs.local" [label="reconlylabs.local", fillcolor="#1e3a8a", shape="oval"];
+  "js:9697cc02d139" [label="001_main.abc123.js", fillcolor="#1e293b", shape="box"];
+  "internal-host:95f3e202f89f" [label="reconlylabs.local", fillcolor="#14532d", shape="box"];
+  "secret:9e9c57bfb2cb" [label="secret:jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9", fillcolor="#7f1d1d", shape="hexagon"];
+  "sourcemap:7a5ef243589a" [label="https://reconlylabs.local/static/js/main.abc123.js.map", fillcolor="#7c2d12", shape="note"];
+  "ip:f7d8cb1df478" [label="http://139.59.61.84:3001", fillcolor="#991b1b", shape="octagon"];
+  "js:fd9d123383dc" [label="002_vendor.def456.js", fillcolor="#1e293b", shape="box"];
+  "sourcemap:139fdca38c87" [label="https://reconlylabs.local/static/js/vendor.def456.js.map", fillcolor="#7c2d12", shape="note"];
+  "app:reconlylabs.local" -> "js:9697cc02d139" [label="critical-js", color="#f97316"];
+  "js:9697cc02d139" -> "internal-host:95f3e202f89f" [label="internal-host", color="#f97316"];
+  "js:9697cc02d139" -> "secret:9e9c57bfb2cb" [label="secret", color="#ef4444"];
+  "js:9697cc02d139" -> "sourcemap:7a5ef243589a" [label="sourcemap", color="#f97316"];
+  "js:9697cc02d139" -> "ip:f7d8cb1df478" [label="ip-leak", color="#ef4444"];
+  "app:reconlylabs.local" -> "js:fd9d123383dc" [label="critical-js", color="#f97316"];
+  "js:fd9d123383dc" -> "internal-host:95f3e202f89f" [label="internal-host", color="#f97316"];
+  "js:fd9d123383dc" -> "sourcemap:139fdca38c87" [label="sourcemap", color="#f97316"];
+}

@@ -1,0 +1,158 @@
+{
+  "target_url": "https://reconlylabs.local",
+  "domain": "reconlylabs.local",
+  "generated_at_utc": "2026-04-15T10:30:00Z",
+  "js_files": [
+    {
+      "url": "https://reconlylabs.local/static/js/main.abc123.js",
+      "saved_as": "001_main.abc123.js",
+      "sha1": "1111111111111111111111111111111111111111",
+      "size_bytes": 426129,
+      "endpoints": [
+        "/api/v1/auth/login",
+        "/api/v1/users/me"
+      ],
+      "urls": [
+        "https://reconlylabs.local/api/v1/auth/login",
+        "https://api.stripe.com/v1/payment_intents"
+      ],
+      "route_paths": [
+        "/dashboard",
+        "/settings/security"
+      ],
+      "third_party_urls": [
+        "https://api.stripe.com/v1/payment_intents",
+        "https://cdn.segment.com/analytics.js/v1/key/analytics.min.js"
+      ],
+      "api_urls": [
+        "https://reconlylabs.local/api/v1/auth/login",
+        "https://reconlylabs.local/api/v1/users/me"
+      ],
+      "internal_urls": [
+        "https://reconlylabs.local/app/config"
+      ],
+      "ip_disclosures": [
+        "http://139.59.61.84:3001"
+      ],
+      "env_vars": [
+        "NEXT_PUBLIC_API_BASE",
+        "NODE_ENV"
+      ],
+      "secrets": [
+        "secret:jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+      ],
+      "sourcemap_urls": [
+        "https://reconlylabs.local/static/js/main.abc123.js.map"
+      ],
+      "npm_packages": [
+        "axios",
+        "react",
+        "@sentry/browser"
+      ],
+      "graphql_endpoints": null
+    },
+    {
+      "url": "https://reconlylabs.local/static/js/vendor.def456.js",
+      "saved_as": "002_vendor.def456.js",
+      "sha1": "2222222222222222222222222222222222222222",
+      "size_bytes": 932017,
+      "endpoints": [
+        "/api/v1/catalog/search"
+      ],
+      "urls": [
+        "https://reconlylabs.local/api/v1/catalog/search",
+        "https://fonts.googleapis.com/css?family=Inter"
+      ],
+      "route_paths": [
+        "/catalog",
+        "/product/:id"
+      ],
+      "third_party_urls": [
+        "https://fonts.googleapis.com/css?family=Inter",
+        "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX"
+      ],
+      "api_urls": [
+        "https://reconlylabs.local/api/v1/catalog/search"
+      ],
+      "internal_urls": [
+        "/assets/runtime-manifest.json"
+      ],
+      "env_vars": [
+        "REACT_APP_RELEASE"
+      ],
+      "secrets": null,
+      "sourcemap_urls": [
+        "https://reconlylabs.local/static/js/vendor.def456.js.map"
+      ],
+      "npm_packages": [
+        "lodash",
+        "redux",
+        "@reduxjs/toolkit"
+      ],
+      "graphql_endpoints": null
+    }
+  ],
+  "summary": {
+    "unique_endpoints": [
+      "/api/v1/auth/login",
+      "/api/v1/users/me",
+      "/api/v1/catalog/search"
+    ],
+    "unique_urls": [
+      "https://reconlylabs.local/api/v1/auth/login",
+      "https://reconlylabs.local/api/v1/users/me",
+      "https://reconlylabs.local/api/v1/catalog/search",
+      "https://api.stripe.com/v1/payment_intents"
+    ],
+    "unique_route_paths": [
+      "/dashboard",
+      "/settings/security",
+      "/catalog",
+      "/product/:id"
+    ],
+    "unique_external_links": [
+      "https://api.stripe.com/v1/payment_intents",
+      "https://fonts.googleapis.com/css?family=Inter",
+      "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX"
+    ],
+    "unique_third_party_urls": [
+      "https://api.stripe.com/v1/payment_intents",
+      "https://cdn.segment.com/analytics.js/v1/key/analytics.min.js",
+      "https://fonts.googleapis.com/css?family=Inter",
+      "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX"
+    ],
+    "unique_api_urls": [
+      "https://reconlylabs.local/api/v1/auth/login",
+      "https://reconlylabs.local/api/v1/users/me",
+      "https://reconlylabs.local/api/v1/catalog/search"
+    ],
+    "unique_internal_urls": [
+      "https://reconlylabs.local/app/config",
+      "/assets/runtime-manifest.json"
+    ],
+    "unique_ip_disclosures": [
+      "http://139.59.61.84:3001"
+    ],
+    "unique_env_vars": [
+      "NEXT_PUBLIC_API_BASE",
+      "NODE_ENV",
+      "REACT_APP_RELEASE"
+    ],
+    "unique_secrets": [
+      "secret:jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+    ],
+    "unique_sourcemap_urls": [
+      "https://reconlylabs.local/static/js/main.abc123.js.map",
+      "https://reconlylabs.local/static/js/vendor.def456.js.map"
+    ],
+    "unique_npm_packages": [
+      "axios",
+      "react",
+      "@sentry/browser",
+      "lodash",
+      "redux",
+      "@reduxjs/toolkit"
+    ],
+    "unique_graphql_endpoints": []
+  }
+}

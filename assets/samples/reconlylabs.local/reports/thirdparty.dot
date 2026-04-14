@@ -1,0 +1,26 @@
+digraph G {
+  graph [layout=twopi, root="app:reconlylabs.local", bgcolor="#0b1220", fontname="Helvetica", fontsize=18, labelloc=t, label="Third-Party and NPM Trust Graph", pad=0.5, nodesep=0.48, ranksep=1.2, overlap=false, splines=true, concentrate=true];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#334155", fontcolor="#e2e8f0", penwidth=1.2];
+  edge [color="#64748b", penwidth=1.2, arrowsize=0.75, fontname="Helvetica", fontsize=10, fontcolor="#cbd5e1"];
+  "app:reconlylabs.local" [label="reconlylabs.local", fillcolor="#1e3a8a", shape="oval"];
+  "thirdparty:8387b2e00443" [label="api.stripe.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:d4a439df0100" [label="cdn.segment.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:2aa4a5636f9b" [label="fonts.googleapis.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:20dc4502cc42" [label="www.googletagmanager.com", fillcolor="#78350f", shape="folder"];
+  "npm:1fdc8c2def94" [label="@reduxjs/toolkit", fillcolor="#4c1d95", shape="tab"];
+  "npm:d108463ffd68" [label="@sentry/browser", fillcolor="#4c1d95", shape="tab"];
+  "npm:8c7fcd9670e4" [label="axios", fillcolor="#4c1d95", shape="tab"];
+  "npm:a148010360e8" [label="lodash", fillcolor="#4c1d95", shape="tab"];
+  "npm:a7d79f6c709d" [label="react", fillcolor="#4c1d95", shape="tab"];
+  "npm:27548f2f352e" [label="redux", fillcolor="#4c1d95", shape="tab"];
+  "app:reconlylabs.local" -> "thirdparty:8387b2e00443" [label="1x", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:d4a439df0100" [label="1x", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:2aa4a5636f9b" [label="1x", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:20dc4502cc42" [label="1x", color="#eab308"];
+  "app:reconlylabs.local" -> "npm:1fdc8c2def94" [label="npm", color="#94a3b8"];
+  "app:reconlylabs.local" -> "npm:d108463ffd68" [label="npm", color="#94a3b8"];
+  "app:reconlylabs.local" -> "npm:8c7fcd9670e4" [label="npm", color="#94a3b8"];
+  "app:reconlylabs.local" -> "npm:a148010360e8" [label="npm", color="#94a3b8"];
+  "app:reconlylabs.local" -> "npm:a7d79f6c709d" [label="npm", color="#94a3b8"];
+  "app:reconlylabs.local" -> "npm:27548f2f352e" [label="npm", color="#94a3b8"];
+}

@@ -1,0 +1,30 @@
+digraph G {
+  graph [layout=twopi, root="app:reconlylabs.local", bgcolor="#0b1220", fontname="Helvetica", fontsize=18, labelloc=t, label="Client Exposure Graph", pad=0.5, nodesep=0.48, ranksep=1.2, overlap=false, splines=true, concentrate=true];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#334155", fontcolor="#e2e8f0", penwidth=1.2];
+  edge [color="#64748b", penwidth=1.2, arrowsize=0.75, fontname="Helvetica", fontsize=10, fontcolor="#cbd5e1"];
+  "app:reconlylabs.local" [label="reconlylabs.local", fillcolor="#1e3a8a", shape="oval"];
+  "secret:9e9c57bfb2cb" [label="secret:jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9", fillcolor="#7f1d1d", shape="hexagon"];
+  "api:6663b448f66a" [label="https://reconlylabs.local/api/v1/auth/login", fillcolor="#0c4a6e", shape="component"];
+  "api:e2b7e891cd74" [label="https://reconlylabs.local/api/v1/users/me", fillcolor="#0c4a6e", shape="component"];
+  "api:ea31721b2e63" [label="https://reconlylabs.local/api/v1/catalog/search", fillcolor="#0c4a6e", shape="component"];
+  "endpoint:c0b19c6167eb" [label="/api/v1/auth/login", fillcolor="#155e75", shape="box"];
+  "endpoint:a5f864434a34" [label="/api/v1/users/me", fillcolor="#155e75", shape="box"];
+  "endpoint:eb355c3b7e52" [label="/api/v1/catalog/search", fillcolor="#155e75", shape="box"];
+  "thirdparty:8387b2e00443" [label="api.stripe.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:d4a439df0100" [label="cdn.segment.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:2aa4a5636f9b" [label="fonts.googleapis.com", fillcolor="#78350f", shape="folder"];
+  "thirdparty:20dc4502cc42" [label="www.googletagmanager.com", fillcolor="#78350f", shape="folder"];
+  "ip:f7d8cb1df478" [label="http://139.59.61.84:3001", fillcolor="#991b1b", shape="octagon"];
+  "app:reconlylabs.local" -> "secret:9e9c57bfb2cb" [label="secret", color="#ef4444"];
+  "app:reconlylabs.local" -> "api:6663b448f66a" [label="api", color="#f97316"];
+  "app:reconlylabs.local" -> "api:e2b7e891cd74" [label="api", color="#f97316"];
+  "app:reconlylabs.local" -> "api:ea31721b2e63" [label="api", color="#f97316"];
+  "app:reconlylabs.local" -> "endpoint:c0b19c6167eb" [label="endpoint", color="#eab308"];
+  "app:reconlylabs.local" -> "endpoint:a5f864434a34" [label="endpoint", color="#eab308"];
+  "app:reconlylabs.local" -> "endpoint:eb355c3b7e52" [label="endpoint", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:8387b2e00443" [label="third-party", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:d4a439df0100" [label="third-party", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:2aa4a5636f9b" [label="third-party", color="#eab308"];
+  "app:reconlylabs.local" -> "thirdparty:20dc4502cc42" [label="third-party", color="#eab308"];
+  "app:reconlylabs.local" -> "ip:f7d8cb1df478" [label="ip-leak", color="#ef4444"];
+}

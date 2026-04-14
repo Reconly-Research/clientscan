@@ -1,0 +1,310 @@
+{
+  "target_url": "https://reconlylabs.local",
+  "domain": "reconlylabs.local",
+  "generated_at_utc": "2026-04-14T21:13:32Z",
+  "nodes": [
+    {
+      "id": "api:6663b448f66a",
+      "label": "https://reconlylabs.local/api/v1/auth/login",
+      "type": "api",
+      "risk": "high"
+    },
+    {
+      "id": "api:e2b7e891cd74",
+      "label": "https://reconlylabs.local/api/v1/users/me",
+      "type": "api",
+      "risk": "high"
+    },
+    {
+      "id": "api:ea31721b2e63",
+      "label": "https://reconlylabs.local/api/v1/catalog/search",
+      "type": "api",
+      "risk": "high"
+    },
+    {
+      "id": "endpoint:a5f864434a34",
+      "label": "/api/v1/users/me",
+      "type": "endpoint",
+      "risk": "medium"
+    },
+    {
+      "id": "endpoint:c0b19c6167eb",
+      "label": "/api/v1/auth/login",
+      "type": "endpoint",
+      "risk": "medium"
+    },
+    {
+      "id": "endpoint:eb355c3b7e52",
+      "label": "/api/v1/catalog/search",
+      "type": "endpoint",
+      "risk": "medium"
+    },
+    {
+      "id": "internal:5bba6f8a44e8",
+      "label": "/assets/runtime-manifest.json",
+      "type": "internal",
+      "risk": "medium"
+    },
+    {
+      "id": "internal:a846d362dbf7",
+      "label": "https://reconlylabs.local/app/config",
+      "type": "internal",
+      "risk": "medium"
+    },
+    {
+      "id": "ip:f7d8cb1df478",
+      "label": "http://139.59.61.84:3001",
+      "type": "ip",
+      "risk": "critical"
+    },
+    {
+      "id": "js:9697cc02d139",
+      "label": "001_main.abc123.js",
+      "type": "js",
+      "risk": "low"
+    },
+    {
+      "id": "js:fd9d123383dc",
+      "label": "002_vendor.def456.js",
+      "type": "js",
+      "risk": "low"
+    },
+    {
+      "id": "npm:1fdc8c2def94",
+      "label": "@reduxjs/toolkit",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "npm:27548f2f352e",
+      "label": "redux",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "npm:8c7fcd9670e4",
+      "label": "axios",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "npm:a148010360e8",
+      "label": "lodash",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "npm:a7d79f6c709d",
+      "label": "react",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "npm:d108463ffd68",
+      "label": "@sentry/browser",
+      "type": "npm",
+      "risk": "low"
+    },
+    {
+      "id": "secret:9e9c57bfb2cb",
+      "label": "secret:jwt_token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+      "type": "secret",
+      "risk": "critical"
+    },
+    {
+      "id": "sourcemap:139fdca38c87",
+      "label": "https://reconlylabs.local/static/js/vendor.def456.js.map",
+      "type": "sourcemap",
+      "risk": "high"
+    },
+    {
+      "id": "sourcemap:7a5ef243589a",
+      "label": "https://reconlylabs.local/static/js/main.abc123.js.map",
+      "type": "sourcemap",
+      "risk": "high"
+    },
+    {
+      "id": "thirdparty:2cf0cb1205e1",
+      "label": "https://fonts.googleapis.com/css?family=Inter",
+      "type": "thirdparty",
+      "risk": "medium"
+    },
+    {
+      "id": "thirdparty:861f1f33e766",
+      "label": "https://api.stripe.com/v1/payment_intents",
+      "type": "thirdparty",
+      "risk": "medium"
+    },
+    {
+      "id": "thirdparty:bb761d5c18cf",
+      "label": "https://cdn.segment.com/analytics.js/v1/key/analytics.min.js",
+      "type": "thirdparty",
+      "risk": "medium"
+    },
+    {
+      "id": "thirdparty:cf7803463fa5",
+      "label": "https://www.googletagmanager.com/gtm.js?id=GTM-XXXX",
+      "type": "thirdparty",
+      "risk": "medium"
+    }
+  ],
+  "edges": [
+    {
+      "from": "js:9697cc02d139",
+      "to": "api:6663b448f66a",
+      "kind": "calls_api",
+      "risk": "high",
+      "label": "api"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "api:e2b7e891cd74",
+      "kind": "calls_api",
+      "risk": "high",
+      "label": "api"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "endpoint:a5f864434a34",
+      "kind": "hits_endpoint",
+      "risk": "medium",
+      "label": "endpoint"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "endpoint:c0b19c6167eb",
+      "kind": "hits_endpoint",
+      "risk": "medium",
+      "label": "endpoint"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "internal:a846d362dbf7",
+      "kind": "uses_internal",
+      "risk": "medium",
+      "label": "internal"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "ip:f7d8cb1df478",
+      "kind": "leaks_ip",
+      "risk": "critical",
+      "label": "ip-leak"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "npm:8c7fcd9670e4",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "npm:a7d79f6c709d",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "npm:d108463ffd68",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "secret:9e9c57bfb2cb",
+      "kind": "exposes_secret",
+      "risk": "critical",
+      "label": "secret"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "sourcemap:7a5ef243589a",
+      "kind": "has_sourcemap",
+      "risk": "high",
+      "label": "sourcemap"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "thirdparty:861f1f33e766",
+      "kind": "calls_thirdparty",
+      "risk": "medium",
+      "label": "third-party"
+    },
+    {
+      "from": "js:9697cc02d139",
+      "to": "thirdparty:bb761d5c18cf",
+      "kind": "calls_thirdparty",
+      "risk": "medium",
+      "label": "third-party"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "api:ea31721b2e63",
+      "kind": "calls_api",
+      "risk": "high",
+      "label": "api"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "endpoint:eb355c3b7e52",
+      "kind": "hits_endpoint",
+      "risk": "medium",
+      "label": "endpoint"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "internal:5bba6f8a44e8",
+      "kind": "uses_internal",
+      "risk": "medium",
+      "label": "internal"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "npm:1fdc8c2def94",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "npm:27548f2f352e",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "npm:a148010360e8",
+      "kind": "uses_package",
+      "risk": "low",
+      "label": "npm"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "sourcemap:139fdca38c87",
+      "kind": "has_sourcemap",
+      "risk": "high",
+      "label": "sourcemap"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "thirdparty:2cf0cb1205e1",
+      "kind": "calls_thirdparty",
+      "risk": "medium",
+      "label": "third-party"
+    },
+    {
+      "from": "js:fd9d123383dc",
+      "to": "thirdparty:cf7803463fa5",
+      "kind": "calls_thirdparty",
+      "risk": "medium",
+      "label": "third-party"
+    }
+  ],
+  "high_risk_chains": 2,
+  "third_party_count": 4,
+  "secret_count": 1
+}

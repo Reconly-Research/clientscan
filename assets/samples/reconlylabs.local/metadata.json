@@ -1,0 +1,25 @@
+{
+  "target_url": "https://reconlylabs.local",
+  "domain": "reconlylabs.local",
+  "scanned_at_utc": "2026-04-15T10:30:00Z",
+  "status_code": 200,
+  "response_headers": {
+    "content-type": [
+      "text/html; charset=utf-8"
+    ],
+    "server": [
+      "nginx"
+    ]
+  },
+  "detected_technology": [
+    "React",
+    "Webpack"
+  ],
+  "js_url_count": 2,
+  "js_downloaded_count": 2,
+  "secret_rules_loaded": true,
+  "secret_rule_count": 210,
+  "pii_rule_count": 40,
+  "sourcemap_count": 2,
+  "rebuilt_file_count": 18
+}
